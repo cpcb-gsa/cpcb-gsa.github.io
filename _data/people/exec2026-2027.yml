@@ -1,3 +1,10 @@
+- name: "Gargi Kher"
+  title: "Ombudsperson"
+  year: 3
+  advisor: "Shikhar Uttam & John Barton"
+  fun_fact: "I once by chance was on the front page of my town's newspaper."
+  photo_year: "2025-2026"
+
 - name: "Maddie Shaklee"
   title: "President"
   year: 3
@@ -32,6 +39,12 @@
   advisor: "Lei Li"
   fun_fact: "I've experienced the thrill of driving a 718 Cayman GT4 on a race track"
 
+- name: "Julie Bove"
+  title: "Secretary of Student Affairs"
+  year: 2
+  advisor: "Jonathan Henninger"
+  fun_fact: "I have a hound dog named Hendrix!"
+
 - name: "Marios Gavrielatos"
   title: "Social Media Manager"
   year: 2
@@ -43,19 +56,6 @@
   year: 2
   advisor: "Fritz Roth"
   fun_fact: "I own more than 20 species of air plants"
-
-- name: "Julie Bove"
-  title: "Secretary of Student Affairs"
-  year: 2
-  advisor: "Jonathan Henninger"
-  fun_fact: "I have a hound dog named Hendrix!"
-
-- name: "Gargi Kher"
-  title: "Ombudsperson"
-  year: 3
-  advisor: "Shikhar Uttam & John Barton"
-  fun_fact: "I once by chance was on the front page of my town's newspaper."
-  photo_year: "2025-2026"
 
 - name: "Palak Chaudhry"
   title: "Senator"

@@ -19,6 +19,13 @@
 		margin-bottom: 0.5rem;
 	}
 }
+
+#year2026-2027 .card-img-top {
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	object-position: center 25%;
+}
+
 .bg-secondary{
 	.card-header{
 		// .h3{

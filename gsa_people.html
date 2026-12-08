@@ -40,6 +40,7 @@ layout: default
 			{% for person in exec_board %}
 			{% assign rownum = forloop.index0 | modulo:3 %}
 			{% assign pic_fname = person.name | truncatewords: 1, "" %}
+			{% assign pic_year = person.photo_year | default: year %}
 			<div class='col' style="margin-top:var(--bs-gutter-y)">
 				{%- if person.title == "Ombudsperson" -%}
 				<div class="card text-center h-100 text-white bg-secondary">
@@ -47,7 +48,7 @@ layout: default
 				<div class="card text-center h-100">
 				{% endif %}
 					<h3 class='card-header text-center'>{{person.title}}</h3>
-					<img class='card-img-top img-rounded mx-auto d-block' src='/assets/images/people_{{year}}/{{pic_fname}}_profile.jpg' alt="">
+					<img class='card-img-top img-rounded mx-auto d-block' src='/assets/images/people_{{pic_year}}/{{pic_fname}}_profile.jpg' alt="">
 					<!-- <p style="font-size:1.25em;margin-bottom:0em;"><strong>{{person.name}}</strong></p> -->
 					<h4 class="card-title">{{person.name}}</h4>
 					<p class='card-text'>
